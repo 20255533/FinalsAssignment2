@@ -1,0 +1,9 @@
+*{
+    area {
+    cursor: pointer;
+}
+
+#area:hover {
+    outline: 2px solid red;
+}
+}
